@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/Bli-AIk/hometown-mod-i18n/compare/v0.2.1...v0.2.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **build:** sync Windows archive extraction from thrash-machine ([#25](https://github.com/Bli-AIk/hometown-mod-i18n/issues/25)) ([fe71d7d](https://github.com/Bli-AIk/hometown-mod-i18n/commit/fe71d7d86b40ed6fb3d29f4ec1c02bbc180e77a1))
+
 ## [0.2.1](https://github.com/Bli-AIk/hometown-mod-i18n/compare/v0.2.0...v0.2.1) (2026-10-27)
 
 
